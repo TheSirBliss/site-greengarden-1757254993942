@@ -1,0 +1,1 @@
+npm install next react react-dom @types/react @types/node tailwindcss autoprefixer postcss @tailwindcss/postcss7-compat

@@ -1,0 +1,48 @@
+Footer from '../components/Footer';
+import Head from 'next/head';
+
+
+export default function CookiePolicy() {
+  return (
+    <>
+      <Head>
+        <title>Cookie Policy | GreenGarden</title>
+        <meta name="description" content="Informativa sui cookie di GreenGarden" />
+      </Head>
+      <div className="container mx-auto p-8">
+        <h1 className="text-3xl font-bold mb-4">Cookie Policy</h1>
+
+        <p className="text-lg mb-4">
+          Ultima modifica: {new Date().toLocaleDateString()}
+        </p>
+
+        <p className="text-lg mb-4">
+          Questa Cookie Policy descrive come GreenGarden utilizza i cookie e tecnologie simili sul suo sito web.  I cookie sono piccoli file di testo che vengono memorizzati sul tuo computer o dispositivo mobile quando visiti il nostro sito web.
+        </p>
+
+        <h2 className="text-2xl font-bold mt-8 mb-4">Tipi di cookie che utilizziamo</h2>
+        <p className="text-lg">
+          Utilizziamo diversi tipi di cookie:
+        </p>
+        <ul className="list-disc list-inside ml-6 text-lg">
+          <li><strong>Cookie strettamente necessari:</strong> Questi cookie sono essenziali per il funzionamento del sito web e non possono essere disattivati.</li>
+          <li><strong>Cookie di performance:</strong> Questi cookie ci aiutano a migliorare le prestazioni del sito web raccogliendo informazioni sull'utilizzo.</li>
+          <li><strong>Cookie di funzionalità:</strong> Questi cookie consentono al sito web di ricordare le tue preferenze.</li>
+          <li><strong>Cookie di targeting:</strong> Questi cookie vengono utilizzati per mostrarti pubblicità mirate.</li>
+        </ul>
+
+        <h2 className="text-2xl font-bold mt-8 mb-4">Come gestire i cookie</h2>
+        <p className="text-lg">
+          Puoi gestire i cookie tramite le impostazioni del tuo browser.  Puoi scegliere di bloccare tutti i cookie o solo alcuni tipi di cookie.  Tuttavia, bloccare tutti i cookie potrebbe impedire il corretto funzionamento del sito web.
+        </p>
+
+        <h2 className="text-2xl font-bold mt-8 mb-4">Contattaci</h2>
+        <p className="text-lg">
+          Per qualsiasi domanda o dubbio sulla nostra Cookie Policy, contattaci all'indirizzo email info@greengarden.it.
+        </p>
+
+      </div>
+      <Footer />
+    </>
+  );
+}
